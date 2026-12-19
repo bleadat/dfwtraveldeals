@@ -3,7 +3,7 @@
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-07",
    "id": "carnival-breeze-2027-01-11",
@@ -27,20 +27,20 @@
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-07",
    "id": "carnival-breeze-2027-02-04",
    "line": "Carnival Cruise Line",
    "nights": 4,
    "perks": [
-    "Up to 55% off all fares"
+    "Up to 40% off all fares"
    ],
    "photoKey": "cozumel-beach",
    "ports": [
     "Cozumel"
    ],
-   "price": 289,
+   "price": 304,
    "priceNote": "Per person, double occupancy · taxes & port fees extra",
    "provider": "Cruisebound",
    "region": "Western Caribbean",
@@ -49,12 +49,12 @@
    "ship": "Carnival Breeze",
    "title": "4-Day Western Caribbean",
    "url": "https://www.cruisebound.com/sailing/105924",
-   "wasPrice": 642
+   "wasPrice": 507
   },
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-07",
    "id": "carnival-breeze-2027-04-19",
@@ -78,7 +78,7 @@
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "departPort": "Galveston, TX",
    "foundOn": "2026-12-14",
    "id": "carnival-dream-2027-03-27",
@@ -103,7 +103,7 @@
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-16",
    "id": "carnival-dream-2027-04-03",
@@ -128,7 +128,7 @@
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-16",
    "id": "carnival-horizon-2027-05-19",
@@ -153,21 +153,18 @@
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-07",
    "id": "carnival-jubilee-2027-01-17",
    "line": "Carnival Cruise Line",
    "nights": 6,
-   "perks": [
-    "Up to 55% off all fares"
-   ],
    "photoKey": "roatan-west-end",
    "ports": [
     "Cozumel",
     "Roatán"
    ],
-   "price": 419,
+   "price": 459,
    "priceNote": "Per person, double occupancy · taxes & port fees extra",
    "provider": "Cruisebound",
    "region": "Western Caribbean",
@@ -175,20 +172,19 @@
    "sailDate": "2027-01-17",
    "ship": "Carnival Jubilee",
    "title": "6-Day Western Caribbean",
-   "url": "https://www.cruisebound.com/sailing/78750",
-   "wasPrice": 931
+   "url": "https://www.cruisebound.com/sailing/78750"
   },
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-16",
    "id": "carnival-miracle-2027-03-15",
    "line": "Carnival Cruise Line",
    "nights": 10,
    "perks": [
-    "Up to 55% off all fares"
+    "Up to 40% off all fares"
    ],
    "photoKey": "galveston-pier",
    "ports": [
@@ -206,12 +202,12 @@
    "ship": "Carnival Miracle",
    "title": "10-Day Eastern Caribbean",
    "url": "https://www.cruisebound.com/sailing/80223",
-   "wasPrice": 1231
+   "wasPrice": 923
   },
   {
    "cabin": "Inside",
    "caveat": "Avoya Travel's lowest listed fare for this sailing on the day we checked. Fares change daily; confirm taxes, port fees and gratuities before you book.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-16",
    "id": "liberty-of-the-seas-2027-01-28",
@@ -221,7 +217,7 @@
    "ports": [
     "Cozumel"
    ],
-   "price": 412,
+   "price": 426,
    "priceNote": "Avoya's lowest listed fare · taxes & port fees usually extra",
    "provider": "Avoya Travel",
    "region": "Western Caribbean",
@@ -234,7 +230,7 @@
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-07",
    "id": "liberty-of-the-seas-2027-02-15",
@@ -249,7 +245,7 @@
     "Cozumel",
     "Costa Maya"
    ],
-   "price": 273,
+   "price": 295,
    "priceNote": "Per person, double occupancy · taxes & port fees extra",
    "provider": "Cruisebound",
    "region": "Western Caribbean",
@@ -258,12 +254,12 @@
    "ship": "Liberty of the Seas",
    "title": "5-Night Western Caribbean",
    "url": "https://www.cruisebound.com/sailing/95308",
-   "wasPrice": 390
+   "wasPrice": 421
   },
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-23",
    "id": "liberty-of-the-seas-2027-03-25",
@@ -276,7 +272,7 @@
    "ports": [
     "Cozumel"
    ],
-   "price": 340,
+   "price": 353,
    "priceNote": "Per person, double occupancy · taxes & port fees extra",
    "provider": "Cruisebound",
    "region": "Western Caribbean",
@@ -285,12 +281,12 @@
    "ship": "Liberty of the Seas",
    "title": "4-Night Western Caribbean",
    "url": "https://www.cruisebound.com/sailing/95706",
-   "wasPrice": 486
+   "wasPrice": 504
   },
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-07",
    "id": "liberty-of-the-seas-2027-04-17",
@@ -305,7 +301,7 @@
     "Costa Maya",
     "Cozumel"
    ],
-   "price": 324,
+   "price": 351,
    "priceNote": "Per person, double occupancy · taxes & port fees extra",
    "provider": "Cruisebound",
    "region": "Western Caribbean",
@@ -314,12 +310,12 @@
    "ship": "Liberty of the Seas",
    "title": "5-Night Western Caribbean",
    "url": "https://www.cruisebound.com/sailing/95702",
-   "wasPrice": 463
+   "wasPrice": 501
   },
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-30",
    "id": "liberty-of-the-seas-2027-05-10",
@@ -334,7 +330,7 @@
     "Costa Maya",
     "Cozumel"
    ],
-   "price": 372,
+   "price": 402,
    "priceNote": "Per person, double occupancy · taxes & port fees extra",
    "provider": "Cruisebound",
    "region": "Western Caribbean",
@@ -343,12 +339,12 @@
    "ship": "Liberty of the Seas",
    "title": "5-Night Western Caribbean",
    "url": "https://www.cruisebound.com/sailing/116781",
-   "wasPrice": 531
+   "wasPrice": 574
   },
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "departPort": "Galveston, TX",
    "foundOn": "2026-12-14",
    "id": "liberty-of-the-seas-2027-06-17",
@@ -375,7 +371,7 @@
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-07",
    "id": "msc-seascape-2027-01-17",
@@ -398,9 +394,9 @@
    "url": "https://www.cruisebound.com/sailing/96346"
   },
   {
-   "cabin": "Oceanview",
+   "cabin": "Suite",
    "caveat": "Avoya Travel's lowest listed fare for this sailing on the day we checked. Fares change daily; confirm taxes, port fees and gratuities before you book.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-07",
    "id": "msc-seascape-2027-01-31",
@@ -412,7 +408,7 @@
     "Roatán",
     "Cozumel"
    ],
-   "price": 343,
+   "price": 1535,
    "priceNote": "Avoya's lowest listed fare · taxes & port fees usually extra",
    "provider": "Avoya Travel",
    "region": "Western Caribbean",
@@ -425,7 +421,7 @@
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-07",
    "id": "msc-seascape-2027-02-21",
@@ -437,7 +433,7 @@
     "Roatán",
     "Cozumel"
    ],
-   "price": 285,
+   "price": 275,
    "priceNote": "Per person, double occupancy · taxes & port fees extra",
    "provider": "Cruisebound",
    "region": "Western Caribbean",
@@ -450,7 +446,7 @@
   {
    "cabin": "Inside",
    "caveat": "Avoya Travel's lowest listed fare for this sailing on the day we checked. Fares change daily; confirm taxes, port fees and gratuities before you book.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "departPort": "Galveston, TX",
    "foundOn": "2026-12-07",
    "id": "msc-seascape-2027-02-28",
@@ -475,7 +471,7 @@
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-07",
    "id": "norwegian-viva-2027-01-09",
@@ -491,7 +487,7 @@
     "Harvest Caye",
     "Costa Maya"
    ],
-   "price": 199,
+   "price": 249,
    "priceNote": "Per person, double occupancy · taxes & port fees extra",
    "provider": "Cruisebound",
    "region": "Western Caribbean",
@@ -500,12 +496,12 @@
    "ship": "Norwegian Viva",
    "title": "7-Night Western Caribbean",
    "url": "https://www.cruisebound.com/sailing/86651",
-   "wasPrice": 398
+   "wasPrice": 498
   },
   {
    "cabin": "Oceanview",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-07",
    "id": "symphony-of-the-seas-2027-01-17",
@@ -521,7 +517,7 @@
     "Roatán",
     "Costa Maya"
    ],
-   "price": 784,
+   "price": 851,
    "priceNote": "Per person, double occupancy · taxes & port fees extra",
    "provider": "Cruisebound",
    "region": "Western Caribbean",
@@ -530,7 +526,7 @@
    "ship": "Symphony of the Seas",
    "title": "7-Night Western Caribbean",
    "url": "https://www.cruisebound.com/sailing/87113",
-   "wasPrice": 1120
+   "wasPrice": 1216
   }
  ],
  "deals": [
@@ -538,7 +534,7 @@
    "adultsOnly": false,
    "boardLabel": "Akumal",
    "caveat": "Apple Vacations' lowest price for these departures on its Dallas-Fort Worth nonstop flights page; other dates, rooms or flights change the price. Flights land in Cancun.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "country": "Mexico",
    "destCode": "CUN",
    "destination": "Akumal, Riviera Maya",
@@ -576,7 +572,7 @@
    "adultsOnly": false,
    "boardLabel": "Riviera Maya",
    "caveat": "Apple Vacations' lowest price for this departure on its Dallas-Fort Worth nonstop flights page; other dates, rooms or flights change the price. Flights land in Cancun.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "country": "Mexico",
    "destCode": "CUN",
    "destination": "Riviera Maya",
@@ -609,7 +605,7 @@
    "adultsOnly": false,
    "boardLabel": "Cozumel",
    "caveat": "Base rate plus Travel by Jen's Dallas air add-on; she doesn't name the airport, and international flights from Dallas leave from DFW. Select dates only; holidays and peak dates cost more. Booked through Jetset Vacations, so confirm the final price and any air taxes at checkout. Flights land in Cancun; the transfer to Cozumel isn't included.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "country": "Mexico",
    "destCode": "CUN",
    "destination": "Cozumel",
@@ -644,7 +640,7 @@
    "adultsOnly": true,
    "boardLabel": "Riviera Maya",
    "caveat": "Base rate plus Travel by Jen's Dallas air add-on; she doesn't name the airport, and international flights from Dallas leave from DFW. Select dates only; holidays and peak dates cost more. Booked through Jetset Vacations, so confirm the final price and any air taxes at checkout.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "country": "Mexico",
    "destCode": "CUN",
    "destination": "Riviera Maya",
@@ -681,7 +677,7 @@
    "adultsOnly": false,
    "boardLabel": "Samaná",
    "caveat": "Base rate plus Travel by Jen's Dallas air add-on; she doesn't name the airport, and international flights from Dallas leave from DFW. Select dates only; holidays and peak dates cost more. Booked through Jetset Vacations, so confirm the final price and any air taxes at checkout. Flights land in Santo Domingo, about a 1¾-hour drive from Samaná; late-2026 dates cost a little more.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "country": "Dominican Republic",
    "destCode": "SDQ",
    "destination": "Samaná",
@@ -716,7 +712,7 @@
    "adultsOnly": false,
    "boardLabel": "Tamarindo",
    "caveat": "Base rate plus Travel by Jen's Dallas air add-on; she doesn't name the airport, and international flights from Dallas leave from DFW. Select dates only; holidays and 2027 dates cost more. Booked through Jetset Vacations, so confirm the final price and any air taxes at checkout.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "country": "Costa Rica",
    "destCode": "LIR",
    "destination": "Tamarindo",
@@ -751,7 +747,7 @@
    "adultsOnly": false,
    "boardLabel": "Punta Cana",
    "caveat": "Base rate plus Travel by Jen's Dallas air add-on; she doesn't name the airport, and international flights from Dallas leave from DFW. Select dates only; holidays and 2027 dates cost more. Booked through Jetset Vacations, so confirm the final price and any air taxes at checkout.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "country": "Dominican Republic",
    "destCode": "PUJ",
    "destination": "Miches, Punta Cana",
@@ -786,7 +782,7 @@
    "adultsOnly": false,
    "boardLabel": "Costa Rica",
    "caveat": "Base rate plus Travel by Jen's Dallas air add-on; she doesn't name the airport, and international flights from Dallas leave from DFW. Select dates only; holidays and 2027 dates cost more. Booked through Jetset Vacations, so confirm the final price and any air taxes at checkout.",
-   "checkedOn": "2026-12-17",
+   "checkedOn": "2026-12-19",
    "country": "Costa Rica",
    "destCode": "SJO",
    "destination": "Arenal & Manuel Antonio",
@@ -818,173 +814,22 @@
    "travelStart": "2026-11-07",
    "tripType": "adventure",
    "url": "https://travelbyjen.com/deals/costa-rica-treehouses-and-igloos-7-days-beach-volcano-w-air-799/"
-  },
-  {
-   "adultsOnly": true,
-   "boardLabel": "Punta Cana",
-   "bookBy": "2026-12-18",
-   "caveat": "From Vacation Express's Dallas-to-Punta Cana page, whose fine print ties its sample fare to DFW. Adults only. Per person, double occupancy, select dates only; airfare can change, bags cost extra, and phone bookings add $10. Book by Dec 18.",
-   "checkedOn": "2026-12-12",
-   "country": "Dominican Republic",
-   "destCode": "PUJ",
-   "destination": "Punta Cana",
-   "fixedDates": false,
-   "foundOn": "2026-12-07",
-   "id": "ve-hyatt-vivid-punta-cana",
-   "includes": [
-    "Round-trip flights from DFW to Punta Cana",
-    "3 nights",
-    "All-inclusive",
-    "Hotel taxes"
-   ],
-   "kind": "All-inclusive resort",
-   "nights": 3,
-   "originCode": "DFW",
-   "perks": [
-    "Save up to 40%",
-    "5-night stays May 1 – Jun 30 from $1,659 per person"
-   ],
-   "photoKey": "pc-sunset-palapas",
-   "price": 1339,
-   "priceNote": "Per person, double occupancy, for Jan 4 – Feb 28 travel · DFW, 3 nights",
-   "provider": "Vacation Express",
-   "region": "Caribbean",
-   "title": "Hyatt Vivid Punta Cana",
-   "travelEnd": "2027-02-28",
-   "travelLabel": "Select dates Jan 4 – Feb 28, 2027",
-   "travelStart": "2027-01-04",
-   "tripType": "beach",
-   "url": "https://www.vacationexpress.com/dallas-punta-cana-vacation-Deals/"
-  },
-  {
-   "adultsOnly": true,
-   "boardLabel": "Los Cabos",
-   "bookBy": "2026-12-18",
-   "caveat": "From Vacation Express's Dallas-to-Los Cabos page, whose fine print ties its sample fare to DFW. Adults only. Per person, double occupancy, select dates only; airfare can change, bags cost extra, and phone bookings add $10. The resort credit has restrictions. Book by Dec 18.",
-   "checkedOn": "2026-12-12",
-   "country": "Mexico",
-   "destCode": "SJD",
-   "destination": "Los Cabos",
-   "fixedDates": false,
-   "foundOn": "2026-12-07",
-   "id": "ve-le-blanc-los-cabos",
-   "includes": [
-    "Round-trip flights from DFW to Los Cabos",
-    "3 nights",
-    "All-inclusive",
-    "Hotel taxes"
-   ],
-   "kind": "All-inclusive resort",
-   "nights": 3,
-   "originCode": "DFW",
-   "perks": [
-    "Up to $2,500 resort credit (restrictions apply)",
-    "5-night stays May 1 – Jun 30 from $3,549 per person"
-   ],
-   "photoKey": "cabo-arch-dusk",
-   "price": 2519,
-   "priceNote": "Per person, double occupancy, for Jan 4 – Feb 28 travel · DFW, 3 nights",
-   "provider": "Vacation Express",
-   "region": "Mexico",
-   "title": "Le Blanc Spa Resort Los Cabos",
-   "travelEnd": "2027-02-28",
-   "travelLabel": "Select dates Jan 4 – Feb 28, 2027",
-   "travelStart": "2027-01-04",
-   "tripType": "beach",
-   "url": "https://www.vacationexpress.com/dallas-los-cabos-vacation-Deals/"
-  },
-  {
-   "adultsOnly": false,
-   "boardLabel": "Negril",
-   "bookBy": "2026-12-18",
-   "caveat": "From Vacation Express's Dallas-to-Jamaica page, whose fine print ties its sample fare to DFW. Per person, double occupancy, select dates only; airfare can change, bags cost extra, and phone bookings add $10. Flights land in Montego Bay. Book by Dec 18.",
-   "checkedOn": "2026-12-12",
-   "country": "Jamaica",
-   "destCode": "MBJ",
-   "destination": "Negril",
-   "fixedDates": false,
-   "foundOn": "2026-12-07",
-   "id": "ve-riu-negril",
-   "includes": [
-    "Round-trip flights from DFW to Montego Bay",
-    "3 nights",
-    "All-inclusive",
-    "Hotel taxes"
-   ],
-   "kind": "All-inclusive resort",
-   "nights": 3,
-   "originCode": "DFW",
-   "perks": [
-    "Save up to 45%",
-    "5-night stays May 1 – Jun 30 from $1,529 per person"
-   ],
-   "photoKey": "jamaica-sailboat",
-   "price": 1269,
-   "priceNote": "Per person, double occupancy, for Jan 4 – Feb 28 travel · DFW, 3 nights",
-   "provider": "Vacation Express",
-   "region": "Caribbean",
-   "title": "Riu Negril",
-   "travelEnd": "2027-02-28",
-   "travelLabel": "Select dates Jan 4 – Feb 28, 2027",
-   "travelStart": "2027-01-04",
-   "tripType": "beach",
-   "url": "https://www.vacationexpress.com/dallas-jamaica-vacation-deals/"
-  },
-  {
-   "adultsOnly": false,
-   "boardLabel": "Negril",
-   "bookBy": "2026-12-18",
-   "caveat": "From Vacation Express's Dallas-to-Jamaica page, whose fine print ties its sample fare to DFW. Per person, double occupancy, select dates only; airfare can change, bags cost extra, and phone bookings add $10. The kids offer and resort credit have restrictions. Flights land in Montego Bay. Book by Dec 18.",
-   "checkedOn": "2026-12-12",
-   "country": "Jamaica",
-   "destCode": "MBJ",
-   "destination": "Negril",
-   "fixedDates": false,
-   "foundOn": "2026-12-07",
-   "id": "ve-royalton-negril",
-   "includes": [
-    "Round-trip flights from DFW to Montego Bay",
-    "3 nights",
-    "All-inclusive",
-    "Hotel taxes"
-   ],
-   "kind": "All-inclusive resort",
-   "nights": 3,
-   "originCode": "DFW",
-   "perks": [
-    "Up to 28% off",
-    "1 kid & 1 teen stay free in select room categories",
-    "Up to $600 resort credit (restrictions apply)",
-    "5-night stays May 1 – Jun 30 from $1,659 per person"
-   ],
-   "photoKey": "montego-bay-harbor",
-   "price": 1479,
-   "priceNote": "Per person, double occupancy, for Jan 4 – Feb 28 travel · DFW, 3 nights",
-   "provider": "Vacation Express",
-   "region": "Caribbean",
-   "title": "Royalton Negril",
-   "travelEnd": "2027-02-28",
-   "travelLabel": "Select dates Jan 4 – Feb 28, 2027",
-   "travelStart": "2027-01-04",
-   "tripType": "beach",
-   "url": "https://www.vacationexpress.com/dallas-jamaica-vacation-deals/"
   }
  ],
- "generatedAt": "2026-12-17T07:59:32-06:00",
+ "generatedAt": "2026-12-19T08:18:21-06:00",
  "meta": {
   "cruiseCount": 20,
-  "dealCount": 14,
-  "nextRefresh": "2026-12-18",
+  "dealCount": 9,
+  "nextRefresh": "2026-12-20",
   "sources": [
    "Travel by Jen",
-   "Vacation Express",
    "Apple Vacations",
    "Cruisebound",
    "Avoya Travel",
    "GetoutofDallas.com"
   ],
-  "updatedAt": "2026-12-17T07:58:53-06:00",
-  "updatedOn": "2026-12-17"
+  "updatedAt": "2026-12-19T08:17:51-06:00",
+  "updatedOn": "2026-12-19"
  },
  "version": 1
 }
