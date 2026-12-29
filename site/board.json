@@ -3,7 +3,7 @@
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-07",
    "id": "carnival-breeze-2027-02-04",
@@ -30,7 +30,7 @@
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "departPort": "Galveston, TX",
    "foundOn": "2026-12-28",
    "id": "carnival-breeze-2027-02-22",
@@ -57,16 +57,14 @@
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-07",
    "id": "carnival-breeze-2027-04-19",
    "line": "Carnival Cruise Line",
    "nights": 5,
    "perks": [
-    "Up to 40% off all fares",
-    "Category upgrade",
-    "Reduced deposit"
+    "50% reduced deposit"
    ],
    "photoKey": "progreso-pier",
    "ports": [
@@ -81,13 +79,12 @@
    "sailDate": "2027-04-19",
    "ship": "Carnival Breeze",
    "title": "5-Day Western Caribbean",
-   "url": "https://www.cruisebound.com/sailing/78619",
-   "wasPrice": 465
+   "url": "https://www.cruisebound.com/sailing/78619"
   },
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "departPort": "Galveston, TX",
    "foundOn": "2026-12-14",
    "id": "carnival-dream-2027-03-27",
@@ -117,16 +114,14 @@
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-16",
    "id": "carnival-dream-2027-04-03",
    "line": "Carnival Cruise Line",
    "nights": 7,
    "perks": [
-    "Up to 40% off all fares",
-    "Category upgrade",
-    "Reduced deposit"
+    "50% reduced deposit"
    ],
    "photoKey": "belize-harbor",
    "ports": [
@@ -142,22 +137,19 @@
    "sailDate": "2027-04-03",
    "ship": "Carnival Dream",
    "title": "7-Day Western Caribbean",
-   "url": "https://www.cruisebound.com/sailing/78709",
-   "wasPrice": 748
+   "url": "https://www.cruisebound.com/sailing/78709"
   },
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-16",
    "id": "carnival-horizon-2027-05-19",
    "line": "Carnival Cruise Line",
    "nights": 8,
    "perks": [
-    "Up to 40% off all fares",
-    "Category upgrade",
-    "Reduced deposit"
+    "50% reduced deposit"
    ],
    "photoKey": "roatan-dock",
    "ports": [
@@ -173,22 +165,19 @@
    "sailDate": "2027-05-19",
    "ship": "Carnival Horizon",
    "title": "8-Day Western Caribbean",
-   "url": "https://www.cruisebound.com/sailing/112308",
-   "wasPrice": 1282
+   "url": "https://www.cruisebound.com/sailing/112308"
   },
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "departPort": "Galveston, TX",
    "foundOn": "2026-12-28",
    "id": "carnival-horizon-2027-07-26",
    "line": "Carnival Cruise Line",
    "nights": 5,
    "perks": [
-    "Up to 40% off all fares",
-    "Category upgrade",
-    "Reduced deposit"
+    "50% reduced deposit"
    ],
    "photoKey": "progreso-pier",
    "ports": [
@@ -203,20 +192,19 @@
    "sailDate": "2027-07-26",
    "ship": "Carnival Horizon",
    "title": "5-Day Western Caribbean",
-   "url": "https://www.cruisebound.com/sailing/112322",
-   "wasPrice": 932
+   "url": "https://www.cruisebound.com/sailing/112322"
   },
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-16",
    "id": "carnival-miracle-2027-03-15",
    "line": "Carnival Cruise Line",
    "nights": 10,
    "perks": [
-    "Up to 40% off all fares"
+    "Up to 55% off all fares"
    ],
    "photoKey": "galveston-pier",
    "ports": [
@@ -234,12 +222,12 @@
    "ship": "Carnival Miracle",
    "title": "10-Day Eastern Caribbean",
    "url": "https://www.cruisebound.com/sailing/80223",
-   "wasPrice": 940
+   "wasPrice": 1253
   },
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-16",
    "id": "liberty-of-the-seas-2027-01-28",
@@ -253,7 +241,7 @@
    "ports": [
     "Cozumel"
    ],
-   "price": 333,
+   "price": 364,
    "priceNote": "Per person, double occupancy · taxes & port fees extra",
    "provider": "Cruisebound",
    "region": "Western Caribbean",
@@ -262,12 +250,12 @@
    "ship": "Liberty of the Seas",
    "title": "4-Night Western Caribbean",
    "url": "https://www.cruisebound.com/sailing/95947",
-   "wasPrice": 476
+   "wasPrice": 520
   },
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-07",
    "id": "liberty-of-the-seas-2027-02-15",
@@ -282,7 +270,7 @@
     "Cozumel",
     "Costa Maya"
    ],
-   "price": 336,
+   "price": 410,
    "priceNote": "Per person, double occupancy · taxes & port fees extra",
    "provider": "Cruisebound",
    "region": "Western Caribbean",
@@ -291,12 +279,12 @@
    "ship": "Liberty of the Seas",
    "title": "5-Night Western Caribbean",
    "url": "https://www.cruisebound.com/sailing/95308",
-   "wasPrice": 480
+   "wasPrice": 586
   },
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-23",
    "id": "liberty-of-the-seas-2027-03-25",
@@ -309,7 +297,7 @@
    "ports": [
     "Cozumel"
    ],
-   "price": 328,
+   "price": 390,
    "priceNote": "Per person, double occupancy · taxes & port fees extra",
    "provider": "Cruisebound",
    "region": "Western Caribbean",
@@ -318,12 +306,12 @@
    "ship": "Liberty of the Seas",
    "title": "4-Night Western Caribbean",
    "url": "https://www.cruisebound.com/sailing/95706",
-   "wasPrice": 469
+   "wasPrice": 557
   },
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-07",
    "id": "liberty-of-the-seas-2027-04-17",
@@ -352,7 +340,7 @@
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-30",
    "id": "liberty-of-the-seas-2027-05-10",
@@ -381,7 +369,7 @@
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "departPort": "Galveston, TX",
    "foundOn": "2026-12-14",
    "id": "liberty-of-the-seas-2027-06-17",
@@ -394,7 +382,7 @@
    "ports": [
     "Cozumel"
    ],
-   "price": 507,
+   "price": 557,
    "priceNote": "Per person, double occupancy · taxes & port fees extra",
    "provider": "Cruisebound",
    "region": "Western Caribbean",
@@ -403,12 +391,12 @@
    "ship": "Liberty of the Seas",
    "title": "4-Night Western Caribbean",
    "url": "https://www.cruisebound.com/sailing/116961",
-   "wasPrice": 724
+   "wasPrice": 796
   },
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-07",
    "id": "msc-seascape-2027-01-17",
@@ -433,7 +421,7 @@
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-07",
    "id": "msc-seascape-2027-01-31",
@@ -458,7 +446,7 @@
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-07",
    "id": "msc-seascape-2027-02-21",
@@ -508,7 +496,7 @@
   {
    "cabin": "Interior",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "departPort": "Galveston, TX",
    "foundOn": "2026-12-28",
    "id": "norwegian-viva-2027-01-23",
@@ -538,7 +526,7 @@
   {
    "cabin": "Balcony",
    "caveat": "Cruisebound's lowest fare for this sailing on the day we checked. Fares, cabins and promos change daily; taxes, port fees and gratuities are extra.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "departPort": "Galveston, TX",
    "foundOn": "2026-11-07",
    "id": "symphony-of-the-seas-2027-01-17",
@@ -554,7 +542,7 @@
     "Roatán",
     "Costa Maya"
    ],
-   "price": 1481,
+   "price": 1410,
    "priceNote": "Per person, double occupancy · taxes & port fees extra",
    "provider": "Cruisebound",
    "region": "Western Caribbean",
@@ -563,7 +551,7 @@
    "ship": "Symphony of the Seas",
    "title": "7-Night Western Caribbean",
    "url": "https://www.cruisebound.com/sailing/87113",
-   "wasPrice": 2116
+   "wasPrice": 2014
   }
  ],
  "deals": [
@@ -609,7 +597,7 @@
    "adultsOnly": false,
    "boardLabel": "Tulum",
    "caveat": "Apple Vacations' lowest price for these departures on its Dallas-Fort Worth nonstop flights page; other dates, rooms or flights change the price. Flights land in Cancun.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "country": "Mexico",
    "destCode": "CUN",
    "destination": "Tulum, Riviera Maya",
@@ -646,7 +634,7 @@
    "adultsOnly": false,
    "boardLabel": "Tulum",
    "caveat": "Apple Vacations' lowest price for these departures on its Dallas-Fort Worth nonstop flights page; other dates, rooms or flights change the price. Flights land in Cancun.",
-   "checkedOn": "2026-12-28",
+   "checkedOn": "2026-12-29",
    "country": "Mexico",
    "destCode": "CUN",
    "destination": "Tulum, Riviera Maya",
@@ -666,15 +654,15 @@
     "Limited time steal of a deal"
    ],
    "photoKey": "tulum-ruins-beach",
-   "price": 1403,
+   "price": 1432,
    "priceNote": "From price per person, 2 adults sharing · flights + hotel + taxes & fees · DFW nonstop, 7 nights",
    "provider": "Apple Vacations",
    "region": "Mexico",
    "stars": 5,
    "title": "Dreams Tulum Resort & Spa",
-   "travelEnd": "2027-05-31",
-   "travelLabel": "Departs May 21 or 24, 2027",
-   "travelStart": "2027-05-21",
+   "travelEnd": "2027-06-01",
+   "travelLabel": "Departs May 25, 2027",
+   "travelStart": "2027-05-25",
    "tripType": "beach",
    "url": "https://www.applevacations.com/flights-by-city/flight-schedule-dallas-ft-worth/"
   },
@@ -893,19 +881,19 @@
    "url": "https://travelbyjen.com/deals/costa-rica-treehouses-and-igloos-7-days-beach-volcano-w-air-799/"
   }
  ],
- "generatedAt": "2026-12-28T11:48:22-06:00",
+ "generatedAt": "2026-12-29T07:59:48-06:00",
  "meta": {
   "cruiseCount": 20,
   "dealCount": 9,
-  "nextRefresh": "2026-12-29",
+  "nextRefresh": "2026-12-30",
   "sources": [
    "Travel by Jen",
    "Apple Vacations",
    "Cruisebound",
    "Avoya Travel"
   ],
-  "updatedAt": "2026-12-28T11:47:48-06:00",
-  "updatedOn": "2026-12-28"
+  "updatedAt": "2026-12-29T07:59:14-06:00",
+  "updatedOn": "2026-12-29"
  },
  "version": 1
 }
